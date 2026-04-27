@@ -2,6 +2,8 @@ import { useState, useEffect, useRef } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../config/i18n';
+import SafetyChatbot from '../components/SafetyChatbot';
+
 import { GOOGLE_MAPS_API_KEY } from '../config/firebase';
 import firestoreService from '../services/firestoreService';
 import { GoogleMap, useJsApiLoader, Marker, Circle } from '@react-google-maps/api';
@@ -1893,6 +1895,9 @@ export default function TouristDashboard() {
           </div>
         )}
       </div>
+
+      {/* Gemini AI Chatbot */}
+      <SafetyChatbot touristData={touristData} safetyScore={liveSafetyScore} />
     </div>
   );
 }
