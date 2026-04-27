@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "TourHelp",
+    "slug": "tourhelp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "tourhelp",
+    "splash": {
+      "backgroundColor": "#0a0e1a"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tourhelp.app",
+      "config": {
+        "googleMapsApiKey": ""
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "TourHelp needs your location for safety monitoring and emergency alerts",
+        "NSLocationAlwaysUsageDescription": "TourHelp uses background location for real-time safety tracking"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0e1a"
+      },
+      "package": "com.tourhelp.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCSF9l0-yd-fezYC3INadMYXjA9NcZAl9k"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "SEND_SMS"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location"
+    ],
+
+    "extra": {
+      "firebase": {
+        "apiKey": "AIzaSyBWZrsVCLcdNEjOo3fQqBhAcmNCuJke-KE",
+        "authDomain": "tour-help-65956.firebaseapp.com",
+        "projectId": "tour-help-65956",
+        "storageBucket": "tour-help-65956.appspot.com",
+        "messagingSenderId": "148997911989",
+        "appId": "1:148997911989:web:596d2672cda49071d895fc"
+      }
+    }
+  }
+}
